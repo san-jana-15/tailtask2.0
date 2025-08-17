@@ -1,0 +1,600 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+
+  <style type="text/tailwindcss">
+    @theme {
+    /* Custom Fonts */
+    --font-righteous: "Righteous", cursive;
+    --font-poppins: "Poppins", sans-serif;
+    --font-rowdies: "Rowdies", cursive;
+    --font-saira: "Saira";
+  }
+</style>
+
+</head>
+
+<body class="font-sans">
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-8 py-4 bg-white">
+    <img src="images/Askmeidentity 2.png" alt="Logo" class="pr-90  h-18">
+    <nav class="flex gap-8">
+      <a href="#" class="font-righteous hover:text-blue-600">Home</a>
+      <a href="#" class="font-righteous hover:text-blue-600">About</a>
+      <a href="#" class="font-righteous hover:text-blue-600">Courses</a>
+      <a href="#" class="font-righteous hover:text-blue-600">Contact</a>
+    </nav>
+    <nav class="flex gap-6">
+      <a href="#" class="transition transform hover:scale-105 hover:shadow-lg"><img src="images/Icon (2).png"></a>
+      <a href="#" class="transition transform hover:scale-105 hover:shadow-lg"><img src="images/Icon.png"></a>
+      <a href="#" class="transition transform hover:scale-105 hover:shadow-lg"><img src="images/Icon (1).png"></a>
+    </nav>
+    <div class="flex gap-4 items-center">
+      <button class="font-righteous text-gray-600 underline underline-offset-4 pr-8 hover:text-blue-600 transition transform hover:scale-105 hover:shadow-lg">Login</button>
+      <button
+        class="font-righteous bg-gradient-to-r from-purple-500 to-blue-500 text-white px-4 py-2 rounded transition transform hover:scale-105 hover:shadow-lg">Signup</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-[radial-gradient(circle_at_center,_#2A0F7F_0%,_#1838A0_50%,_#0C1A3C_100%)] text-white">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 items-center px-8 py-16">
+
+      <!-- Left Content -->
+      <div>
+        <p class="font-righteous uppercase tracking-widest text-gray-300">Successful coaches are visionaries</p>
+        <h1 class="font-righteous text-5xl font-bold leading-tight mt-4">
+          Good <span class="text-[#0E38CD]">coaching</span> is <br>
+          good teaching & <br>
+          nothing else.
+        </h1>
+        <div class="flex gap-4 mt-6">
+          <button class="font-righteous border border-white px-6 py-2 rounded transition transform hover:scale-105 hover:shadow-lg">View Courses</button>
+          <button class="font-righteous text-white transition transform hover:scale-105 hover:shadow-lg">Get Free Consultation</button>
+        </div>
+        <!-- Search Box -->
+        <div class="bg-white rounded-md flex items-center mt-8 p-2 w-full max-w-md">
+          <input type="text" placeholder="What do you want to learn today?"
+            class="font-righteous flex-1 px-3 py-2 text-black outline-none">
+
+          <button
+            class="font-righteous flex items-center gap-2 bg-gradient-to-r from-[#3828b6] via-[#5239c3] to-[#734fd3] px-6 py-2 rounded text-white transition transform hover:scale-105 hover:shadow-lg">
+            <img src="images/Icon (7).png" alt="Search Icon" class="w-5 h-5">
+            Search
+          </button>
+        </div>
+
+        <!-- Decorative Arc -->
+        <div class="mt-10">
+          <svg width="120" height="120" class="text-blue-300 opacity-30">
+            <circle cx="60" cy="60" r="50" stroke="currentColor" stroke-width="2" fill="none" stroke-dasharray="6,6" />
+          </svg>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="relative flex justify-center">
+        <!-- Glow -->
+        <div class="absolute w-72 h-72 bg-white rounded-full blur-3xl opacity-30 top-10"></div>
+
+        <!-- Testimonial -->
+        <div
+          class="absolute top-10 right-90 backdrop-blur-md text-white text-sm max-w-xs p-4 rounded-lg flex items-start gap-3">
+          <!-- Image -->
+          <img src="images/Group 1000014970.png" alt="Profile" class="w-12 h-30 rounded-full object-cover">
+
+          <!-- Text -->
+          <div>
+            <p class="font-righteous font-bold">Shyam</p>
+            <p class="font-righteous mt-1 text-gray-200">
+              In a coaching role, you ask the questions and rely more on your staff,
+              who become the experts, to provide the information.
+            </p>
+            <span class="text-blue-400 font-righteous">4.0</span>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- White Blur Glow -->
+          <div class="absolute inset-0 flex justify-center items-center">
+            <div class="w-72 h-72 bg-white rounded-full blur-2xl opacity-40"></div>
+          </div>
+
+          <!-- Person Image -->
+          <img src="images/brunette-woman-hugging-laptop-no-bg.png" alt="Person" class="relative z-10 max-w-sm">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Logo Bar -->
+    <div class="bg-gradient-to-r from-purple-900 to-blue-900 py-6 border-t-4 border-[#837ec9]">
+      <div class="flex justify-center gap-16 opacity-80">
+        <img src="images/spot.png" alt="Spotify" class="h-8">
+        <img src="images/ama.png" alt="Amazon" class="h-8">
+        <img src="images/cisco.png" alt="Spotify" class="h-8">
+        <img src="images/log.png" alt="Cisco" class="h-8">
+        <img src="images/spot.png" alt="Logitech" class="h-8">
+        <img src="images/ama.png" alt="Amazon" class="h-8">
+      </div>
+    </div>
+
+  </section>
+
+  <section class="bg-[#eaf3ff] py-16">
+    <!-- Heading -->
+    <div class="text-center mb-12 py-8 leading-7">
+      <img class="h-[70px] w-[70px] absolute top-255 left-70" src="images/Ellipse 118.png">
+      <h2 class="font-rowdies text-4xl font-bold">
+        Featured <span class="text-blue-500">Course</span>
+      </h2>
+      <p class="font-righteous mt-2 text-2xl">
+        THE FEATURE COURSES ARE WE INVENTED OUR TEACHING PART
+      </p>
+    </div>
+
+    <!-- Courses Grid -->
+    <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-4">
+
+      <!-- Card -->
+      <div class="bg-white rounded-xl shadow p-4 transition transform hover:scale-105 hover:shadow-lg">
+        <img src="images/Mask group (2).png" alt="Course 1" class="rounded-lg mb-4">
+        <div class="flex justify-between text-gray-500 text-sm mb-2">
+          <span class="font-saira">1,957 Students</span>
+          <span class="font-saira">0h 59m</span>
+        </div>
+        <h3 class=" font-saira mb-4 text-[#324361]">
+          Motion Graphics: Create a Nice Typography Animation
+        </h3>
+        <div class="flex justify-between items-center">
+          <span class="font-saira font-semibold text-[#4E596B]">Rs.499</span>
+          <img src="images/cart-icon.png" alt="cart" class="w-5 h-5">
+        </div>
+      </div>
+
+      <!-- Repeat Cards -->
+      <div class="bg-white rounded-xl shadow p-4 transition transform hover:scale-105 hover:shadow-lg">
+        <img src="images/Mask group.png" alt="Course 2" class="rounded-lg mb-4">
+        <div class="flex justify-between text-gray-500 text-sm mb-2">
+          <span class="font-saira">8,575 Students</span>
+          <span class="font-saira">0h 59m</span>
+        </div>
+        <h3 class="font-saira font-semibold mb-4 text-[#324361]">
+          Advance PHP knowledge with JS to<br>
+          make smart web
+        </h3>
+        <div class="flex justify-between items-center">
+          <span class="font-saira font-semibold text-[#4E596B]">Rs.499</span>
+          <img src="images/cart-icon.png" alt="cart" class="w-5 h-5">
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4 transition transform hover:scale-105 hover:shadow-lg">
+        <img src="images/Mask group (1).png" alt="Course 3" class="rounded-lg mb-4">
+        <div class="font-saira flex justify-between text-gray-500 text-sm mb-2">
+          <span class="font-saira">29,857 Students</span>
+          <span class="font-saira">02h 45m</span>
+        </div>
+        <h3 class="font-saira font-semibold mb-4 text-[#324361]">
+          Education Software and PHP and JS<br>
+          System Script
+        </h3>
+        <div class="font-saira flex justify-between items-center">
+          <span class="font-saira font-semibold text-[#4E596B]">Rs.499</span>
+          <img src="images/cart-icon.png" alt="cart" class="w-5 h-5">
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4 transition transform hover:scale-105 hover:shadow-lg">
+        <img src="images/Mask group (3).png" alt="Course 4" class="rounded-lg mb-4">
+        <div class="flex justify-between text-gray-500 text-sm mb-2">
+          <span class="font-saira">5,437 Students</span>
+          <span class="font-saira">0h 49m</span>
+        </div>
+        <h3 class="font-saira font-semibold mb-4 text-[#324361]">
+          The Complete Financial Analyst<br>
+          Training & Investing
+        </h3>
+        <div class="flex justify-between items-center">
+          <span class="font-saira font-semibold text-[#4E596B]">Rs.499</span>
+          <img src="images/cart-icon.png" alt="cart" class="w-5 h-5">
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4 transition transform hover:scale-105 hover:shadow-lg">
+        <img src="images/Mask group (4).png" alt="Course 5" class="rounded-lg mb-4">
+        <div class="flex justify-between text-gray-500 text-sm mb-2">
+          <span class="font-saira">595 Students</span>
+          <span class="font-saira">0h 49m</span>
+        </div>
+        <h3 class="font-saira font-semibold mb-4 text-[#324361]">
+          Marketing 2023: Complete Guide To<br>
+          Instagram Growth
+        </h3>
+        <div class="flex justify-between items-center">
+          <span class="font-saira font-semibold text-[#4E596B]">Rs.499</span>
+          <img src="images/cart-icon.png" alt="cart" class="w-5 h-5">
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow p-4 transition transform hover:scale-105 hover:shadow-lg">
+        <img src="images/Mask group (5).png" alt="Course 6" class="rounded-lg mb-4">
+        <div class="font-saira flex justify-between text-gray-500 text-sm mb-2">
+          <span class="font-saira">456 Students</span>
+          <span class="font-saira">03h 04m</span>
+        </div>
+        <h3 class="font-saira font-semibold mb-4 text-[#324361]">
+          Learn 3D Modelling and Design <br>
+          for Beginners
+        </h3>
+        <div class="flex justify-between items-center">
+          <span class="font-saira font-semibold text-[#4E596B]">Rs.499</span>
+          <img src="images/cart-icon.png" alt="cart" class="w-5 h-5">
+        </div>
+      </div>
+    </div>
+
+    <!-- Button -->
+    <div class="text-center mt-12">
+      <button
+        class="font-righteous py-3 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-lg shadow px-4 hover:from-blue-600 hover:to-purple-600 transition transition transform hover:scale-105 hover:shadow-lg">
+        Explore courses
+      </button>
+    </div>
+  </section>
+
+
+  <section class="bg-gradient-to-r from-[#7093ea] via-[#6260dd] to-[#572dce] py-34 text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 text-center relative">
+
+      <!-- Section Title -->
+      <h2 class="font-righteous font-bold mb-2 text-4xl leading-7">
+        Why <span class="text-[#0E38CD]">learn</span> with our courses?
+      </h2>
+      <p class="font-saira mx-auto text-gray-200 mb-12 text-2xl leading-7 pb-8 pt-4">
+        We are providing the best courses and top classes.<br>
+        And extraordinary placement training.....
+      </p>
+
+      <!-- Features -->
+      <div class="grid grid-cols-3 gap-8 relative">
+
+        <!-- Learn -->
+        <div>
+          <div class="flex justify-center mb-4">
+            <img src="images/Icon (3).png" alt="Learn" class="h-12 w-12">
+          </div>
+          <h3 class="font-righteous font-bold">01. Learn</h3>
+          <p class="font-righteous text-sm text-gray-200">
+            Learn continually. There is always <br> "one more thing" to learn.
+          </p>
+        </div>
+
+        <!-- Vertical Dividers -->
+        <div class="absolute top-0 bottom-0 left-1/3 border-l border-dashed border-gray-300 opacity-40"></div>
+        <div class="absolute top-0 bottom-0 left-2/3 border-l border-dashed border-gray-300 opacity-40"></div>
+
+        <!-- Graduate -->
+        <div>
+          <div class="flex justify-center mb-4">
+            <img src="images/Icon (4).png" alt="Graduate" class="h-12 w-12">
+          </div>
+          <h3 class="font-bold font-righteous">02. Graduate</h3>
+          <p class="font-righteous text-sm text-gray-200">
+            Be bold, be courageous,<br> be your best.
+          </p>
+        </div>
+
+        <!-- Work -->
+        <div>
+          <div class="flex justify-center mb-4">
+            <img src="images/Icon (5).png" alt="Work" class="h-12 w-12">
+          </div>
+          <h3 class="font-bold font-righteous">03. Work</h3>
+          <p class="text-sm text-gray-200 font-righteous">
+            Great companies are built in the office<br>
+            with hard work put in by team.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-gradient-to-b from-[#fefeff] via-[#eaf4ff] to-[#ddeeff] py-16  w-full h-135">
+    <div class="max-w-6xl mx-auto text-center px-4">
+      <!-- Heading -->
+      <h2 class="font-righteous text-3xl font-bold mb-2 text-4xl">
+        Top <span class="text-[#0E38CD]">Categories</span>
+      </h2>
+      <p class="font-righteous text-gray-600 text-2xl">
+        100+ unique online course list designs
+      </p>
+
+      <!-- Categories -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mt-12">
+        <!-- Category Card -->
+        <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center  transition transform hover:scale-105 hover:shadow-lg">
+          <div class="p-4 rounded-lg">
+            <img src="images/speaker.png" alt="Digital Marketing" class="w-16 h-16">
+          </div>
+          <h3 class="mt-4 font-semibold pb-2 font-righteous">Digital Marketing</h3>
+          <p class="text-gray-500 text-sm font-righteous pb-4 pt-4">25 Courses</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center  transition transform hover:scale-105 hover:shadow-lg">
+          <div class="p-4 rounded-lg">
+            <img src="images/code.png" alt="Web Development" class="w-16 h-16">
+          </div>
+          <h3 class="mt-4 font-semibold font-righteous">Web Development</h3>
+          <p class="text-gray-500 text-sm font-righteous pb-4 pt-4">16 Courses</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center  transition transform hover:scale-105 hover:shadow-lg">
+          <div class="p-4 rounded-lg">
+            <img src="images/lap.png" alt="Art & Humanities" class="w-16 h-16">
+          </div>
+          <h3 class="mt-4 font-semibold font-righteous">Art & Humanities</h3>
+          <p class="text-gray-500 text-sm font-righteous pb-4 pt-4">76 Courses</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center  transition transform hover:scale-105 hover:shadow-lg">
+          <div class="p-4 rounded-lg">
+            <img src="images/man.png" alt="Personal Development" class="w-16 h-16">
+          </div>
+          <h3 class="mt-4 font-semibold font-righteous">Personal Development</h3>
+          <p class="text-gray-500 text-sm font-righteous pb-4 pt-4">22 Courses</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center transition transform hover:scale-105 hover:shadow-lg">
+          <div class="p-4 rounded-lg">
+            <img src="images/cube.png" alt="IT and Software" class="w-16 h-16">
+          </div>
+          <h3 class="mt-4 font-semibold font-righteous">IT and Software</h3>
+          <p class="text-gray-500 text-sm font-righteous pb-4 pt-4">110 Courses</p>
+        </div>
+
+        <div class="bg-white rounded-lg shadow-md p-6 flex flex-col items-center transition transform hover:scale-105 hover:shadow-lg">
+          <div class="p-4 rounded-lg">
+            <img src="images/pen.png" alt="Graphic Design" class="w-16 h-16">
+          </div>
+          <h3 class="mt-4 font-semibold font-righteous">Graphic <br>Design</h3>
+          <p class="text-gray-500 text-sm font-righteous pb-4 pt-4">85 Courses</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-[#ffffff] py-14">
+    <div class="max-w-6xl mx-auto px-4">
+
+      <div class="text-center mb-12">
+        <img class="h-[70px] w-[70px] absolute top-930 right-30" src="images/Polygon 7.png">
+        <img class="h-[70px] w-[70px] absolute top-910 left-40" src="images/Polygon 8.png">
+        <img class="h-[70px] w-[70px] absolute top-840 left-170" src="images/Polygon 7.png">
+      </div>
+
+      <!-- Subscribe Section -->
+      <div
+        class="relative bg-gradient-to-r from-[#a9bbfd]/80  via-[#8d5afc]/80 to-[#e542ff]/80  rounded-xl p-8 py-20 text-center text-white shadow-lg transition transform hover:scale-105 hover:shadow-lg">
+        <!-- Decorative floating avatars -->
+        <img src="images/Ellipse 166.png" alt=""
+          class="absolute top-12 left-8 w-10 h-10 rounded-full border-2 border-none">
+        <img src="images/Ellipse 166 (1).png" alt=""
+          class="absolute top-12 right-8 w-10 h-10 rounded-full border-2 border-none">
+        <img src="images/Ellipse 167.png" alt=""
+          class="absolute bottom-12 left-8 w-10 h-10 rounded-full border-2 border-none">
+        <img src="images/Ellipse 168.png" alt=""
+          class="absolute bottom-12 right-8 w-10 h-10 rounded-full border-2 border-none">
+        <img src="images/Ellipse 166.png" alt=""
+          class="absolute top-36 right-28 w-10 h-10 rounded-full border-2 border-white">
+        <img src="images/Ellipse 166 (1).png" alt=""
+          class="absolute top-36 left-28 w-10 h-10 rounded-full border-2 border-white">
+
+
+        <h2 class="text-2xl font-bold mb-2 font-righteous">Subscribe For Get Update<br> Every New Courses</h2>
+        <p class="text-sm opacity-90 mb-6 font-righteous">20k+ students daily learn with Eduvi. Subscribe for new
+          courses.</p>
+
+        <!-- Email form -->
+        <form class="flex justify-center max-w-md mx-auto">
+          <input type="email" placeholder="enter your email"
+            class="flex-1 p-3 rounded-l-lg bg-[#FFFFFF] opacity-50 text-black font-righteous" />
+          <button type="submit"
+            class="bg-blue-800 px-6 py-3 rounded-r-lg font-righteous hover:bg-blue-900 transition">Subscribe</button>
+        </form>
+      </div>
+      <br>
+      <br>
+      <br>
+      <!-- Video Section -->
+      <div class="mt-16 flex justify-center relative">
+        <div class="relative rounded-2xl overflow-hidden shadow-lg">
+          <img src="images/Rectangle 8691.png" alt="Video Preview" class="w-240 h-110">
+
+          <!-- Play Button -->
+          <div class="absolute inset-0 flex items-center justify-center">
+            <div class="bg-white bg-opacity-50 p-6 rounded-full  transition transform hover:scale-105 hover:shadow-lg">
+              <div class="bg-gradient-to-r from-[#21b573] via-[#5480ab] to-[#7d58d7] rounded-full p-4 shadow-lg  transition transform hover:scale-105 hover:shadow-lg">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="currentColor"
+                  viewBox="0 0 20 20">
+                  <path d="M6 4l12 6-12 6V4z" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decorative bottom right shape -->
+        <div class="">
+          <img class="h-[200px] w-[200px] absolute bottom-0 right-10" src="images/banner_right.png.png">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="bg-gradient-to-b from-[#fefeff] via-[#eaf4ff] to-[#ddeeff] py-14 ">
+    <div class="text-center mb-12 p-26">
+      <h2 class="text-2xl font-bold text-blue-700 font-righteous pb-10 text-4xl">Testimonials</h2>
+      <p class="text-gray-600 font-righteous pb-10 text-2xl">What our student say about us</p>
+    </div>
+
+    <!-- Testimonials container -->
+    <div class="flex flex-wrap justify-center gap-8 px-4">
+      <!-- Card 1 -->
+      <div class="relative bg-white  shadow-md p-6 w-100 hover:bg-gradient-to-b from-[#7395ea] to-[#5736d0] z-0 -mr-10  transition transform hover:scale-105 hover:shadow-lg">
+        <!-- Profile image -->
+        <div class="absolute -top-10 left-1/2 transform -translate-x-1/2">
+          <img src="images/th (1) 4.png" alt="Profile" class="w-16 h-16 rounded-full border-4 border-white shadow">
+        </div>
+        <p class="text-gray-700 mt-8 text-sm text-left font-righteous">
+          Such an amazing trainer and easily understand the entire syllabus, and the guidance will be super and good to
+          the way of explaining.
+        </p>
+        <!-- Stars -->
+        <div class="flex justify-center mt-4 space-x-1">
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-purple-400">★</span>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="relative bg-white  shadow-2xl -top-15 p-6 w-100 hover:bg-gradient-to-b from-[#7395ea] to-[#5736d0] z-10  transition transform hover:scale-105 hover:shadow-lg">
+        <div class="absolute -top-10 left-1/2 transform -translate-x-1/2">
+          <img src="images/th (1) 4.png" alt="Profile" class="w-16 h-16 rounded-full border-4 border-white shadow">
+        </div>
+        <p class="text-gray-700 mt-8 text-sm text-left font-righteous">
+          Such an amazing trainer and easily understand the entire syllabus, and the guidance will be super and good to
+          the way of explaining.
+        </p>
+        <div class="flex justify-center mt-4 space-x-1">
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-purple-400">★</span>
+          <span class="text-purple-400">★</span>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="relative bg-white  shadow-md p-6 w-100 hover:bg-gradient-to-b from-[#7395ea] to-[#5736d0] z-0 -ml-10  transition transform hover:scale-105 hover:shadow-lg">
+        <div class="absolute -top-10 left-1/2 transform -translate-x-1/2">
+          <img src="images/th (1) 4.png" alt="Profile" class="w-16 h-16 rounded-full border-4 border-white shadow">
+        </div>
+        <p class="text-gray-700 mt-8 text-sm text-left font-righteous">
+          Such an amazing trainer and easily understand the entire syllabus, and the guidance will be super and good to
+          the way of explaining.
+        </p>
+        <div class="flex justify-center mt-4 space-x-1 ">
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-orange-400">★</span>
+          <span class="text-purple-400">★</span>
+        </div>
+      </div>
+      <div class="text-center mb-12">
+        <img class="h-[70px] w-[70px] absolute top-1110 left-50" src="images/Ellipse 1217.png">
+      </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <!-- Footer -->
+    <footer class="bg-gradient-to-r from-[#9d40c9] via-[#725cd6] to-[#477ae3] text-black pt-10 pb-4">
+      <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-5 gap-6">
+
+        <!-- Connect -->
+        <div>
+          <h3 class="font-semibold mb-3 font-righteous hover:text-white">Connect</h3>
+          <div class="flex items-center mb-2>
+            <img src="images/Askmeidentity 1.png" alt="Logo" class="w-38 h-20 mr-2">
+          </div>
+          <p class="text-sm font-righteous hover:text-white">
+            Sri Jagannath Nivas 6-1-164/35/1, Pragati Colony, Nallakunta, Hyderabad, TS, 500045
+          </p>
+        </div>
+
+        <!-- Classes -->
+        <div>
+          <h3 class="font-semibold mb-3 font-righteous  hover:text-white">Classes</h3>
+          <ul class="space-y-1 text-sm font-righteous">
+            <li class=" hover:text-white">Classroom courses</li>
+            <li class=" hover:text-white">Virtual classroom courses</li>
+            <li class=" hover:text-white">E-learning courses</li>
+            <li class=" hover:text-white">Video Courses</li>
+            <li class=" hover:text-white">Offline Courses</li>
+          </ul>
+        </div>
+
+        <!-- Community -->
+        <div>
+          <h3 class="font-semibold mb-3 font-righteous  hover:text-white">Community</h3>
+          <ul class="space-y-1 text-sm font-righteous">
+            <li class=" hover:text-white">Learners</li>
+            <li class=" hover:text-white">Partners</li>
+            <li class=" hover:text-white">Developers</li>
+            <li class=" hover:text-white">Transactions</li>
+            <li class=" hover:text-white">Blog</li>
+          </ul>
+        </div>
+
+        <!-- Quick links -->
+        <div>
+          <h3 class="font-semibold mb-3 font-righteous  hover:text-white">Quick links</h3>
+          <ul class=" space-y-1 text-sm font-righteous">
+            <li class=" hover:text-white">Home</li>
+            <li class=" hover:text-white">Professional Education</li>
+            <li class=" hover:text-white">Courses</li>
+            <li class=" hover:text-white">Admissions</li>
+            <li class=" hover:text-white">Testimonial</li>
+            <li class=" hover:text-white">Programs</li>
+            </ul>
+        </div>
+
+        <!-- More -->
+        <div>
+          <h3 class="font-semibold mb-3 font-righteous  hover:text-white">More</h3>
+          <ul class="space-y-1 text-sm font-righteous">
+            <li class=" hover:text-white">Press</li>
+            <li class=" hover:text-white">Investors</li>
+            <li class=" hover:text-white">Terms</li>
+            <li class=" hover:text-white">Privacy</li>
+            <li class=" hover:text-white">Help</li>
+            <li class=" hover:text-white">Contact</li>
+            </ul>
+        </div>
+      </div>
+
+      <!-- Social Icons -->
+      <div
+        class="flex justify-center py-4 mt-8 space-x-4 bg-gradient-to-r from-[#7843c0]/75 to-[#5556c8]/50 from-[#386ed5/50]">
+        <a href="#" class="bg-white rounded-full p-2 transition transform hover:scale-105 hover:shadow-lg"><img src="images/Instagram.png" class="w-5 h-5"></a>
+        <a href="#" class="bg-white rounded-full p-2 transition transform hover:scale-105 hover:shadow-lg"><img src="images/WhatsApp.png" class="w-5 h-5"></a>
+        <a href="#" class="bg-white rounded-full p-2 transition transform hover:scale-105 hover:shadow-lg"><img src="images/Twitter.png" class="w-5 h-5"></a>
+        <a href="#" class="bg-white rounded-full p-2 transition transform hover:scale-105 hover:shadow-lg"><img src="images/LinkedIn.png" class="w-5 h-5"></a>
+        <a href="#" class="bg-white rounded-full p-2 transition transform hover:scale-105 hover:shadow-lg"><img src="images/YouTube.png" class="w-5 h-5"></a><br>
+      </div>
+      <div class="bg-gradient-to-r from-[#6b39ce] to-[#335ee0]">
+        <p>
+        <p class="text-center text-white font-righteous transition transform hover:scale-105 hover:shadow-lg">© Copyright 2023 askmeidentity, All Rights Reserved</p>
+        </p>
+      </div>
+    </footer>
+
+
+</body>
+
+</html>
